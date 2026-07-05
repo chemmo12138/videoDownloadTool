@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+*.so
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 日志与临时文件
+*.log
+stdout.log
+stderr.log
+logs/
+
+# 前端
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 配置文件（用户私有）
+config.json
+
+# 下载目录
+downloads/
+
+# CodeBuddy
+.codebuddy/
